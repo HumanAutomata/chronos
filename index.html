@@ -3,28 +3,25 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>Cycle Tracker</title>
+    <title>Time Tracker</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Period tracker</h1>
-    <form>
-      <fieldset>
-        <legend>Enter your period start and end date</legend>
-        <p>
-          <label for="start-date">Start date</label>
-          <input type="date" id="start-date" required />
-        </p>
-        <p>
-          <label for="end-date">End date</label>
-          <input type="date" id="end-date" required />
-        </p>
-      </fieldset>
-      <p>
-        <button type="submit">Add Period</button>
-      </p>
-    </form>
-    <section id="past-periods"></section>
-    <script src="app.js" defer></script>
+    <h1>Time tracker</h1>
+
+    <div id="time">
+      <span class="digit" id="hr">00</span> <unit>Hr</unit>
+      <span class="digit" id="min">00</span> <unit>Min</unit>
+      <span class="digit" id="sec">00</span> <unit>Sec</unit>
+      <span class="digit" id="count">00</span>
+    </div>
+
+    <div id="buttons">
+      <button class="button" id="start">Start</button>
+      <button class="button" id="stop">Stop</button>
+      <button class="button" id="reset">Reset</button>
+    </div>
+
+    <script src="app.js"></script>
   </body>
 </html>

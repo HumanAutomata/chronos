@@ -1,23 +1,66 @@
+@font-face {
+  font-family: "Recursive";
+  src: url("font/RecMonoCasual-Bold-1.085.ttf") format("truetype");
+}
+
 body {
-  margin: 1vh 1vw;
-  background-color: #eeffee;
-}
-ul,
-fieldset,
-legend {
-  border: 1px solid;
-  background-color: white;
-}
-ul {
   padding: 0;
-  font-family: monospace;
+  margin: 0;
+  font-family: Recursive;
 }
-li,
-legend {
-  list-style-type: none;
-  padding: 0.2em 0.5em;
-  background-color: #ccffcc;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background-color: #6e6a86;
 }
-li:nth-of-type(even) {
-  background-color: inherit;
+
+h1 {
+  color: #eb6f92;
+  text-align: center;
+}
+
+.digit {
+  font-size: 150px;
+  color: #191724;
+}
+
+.unit {
+  font-size: 30px;
+  color: #e0def4;
+}
+
+#buttons {
+  margin-top: 50px;
+}
+
+.button {
+  width: 100px;
+  padding: 10px 15px;
+  margin: 0px 20px;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 4px;
+  border-top-left-radius: 4px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.5s;
+  color: white;
+  font-weight: 500;
+}
+
+#start {
+  background-color: #31748f;
+}
+
+#stop {
+  background-color: #eb6f92;
+}
+
+#reset {
+  background-color: #c4a7e7;
 }
