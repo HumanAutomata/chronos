@@ -1,27 +1,37 @@
 let startBtn = document.getElementById("start");
-let stopBtn = document.getElementById("stop");
 let resetBtn = document.getElementById("reset");
+let saveBtn = document.getElementById("save");
+
 let hour = 00;
 let minute = 00;
 let second = 00;
 let count = 00;
+
+let timer = false;
+
 startBtn.addEventListener("click", function () {
-  timer = true;
-  stopWatch();
+  if (!timer) {
+    timer = true;
+    document.getElementById("start").innerHTML = "stop";
+    stopWatch();
+  }
+  else {
+    timer = false;
+    document.getElementById("start").innerHTML = "start";
+  }
 });
-stopBtn.addEventListener("click", function () {
-  timer = false;
-});
+
 resetBtn.addEventListener("click", function () {
   timer = false;
-  hour = 0;
-  minute = 0;
-  second = 0;
-  count = 0;
+  hour = minute = second = count = 0;
   document.getElementById("hr").innerHTML = "00";
   document.getElementById("min").innerHTML = "00";
   document.getElementById("sec").innerHTML = "00";
   document.getElementById("count").innerHTML = "00";
+});
+
+saveBtn.addEventListener("click", function () {
+  console.log("saving, trust");
 });
 
 function stopWatch() {
